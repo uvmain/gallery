@@ -30,8 +30,8 @@
     "deps:update": "go get -u && go mod tidy && pnpm update -r --latest"
   },
   "devDependencies": {
-    "caddy-baron": "^5.0.2",
+    "caddy-baron": "^5.0.4",
     "cross-env": "^10.1.0",
-    "cspell": "^10.4.1"
+    "cspell": "^10.7.0"
   }
 }
